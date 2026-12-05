@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duval Diamond Cleaning Services LLC | Residential &amp; Commercial Cleaning</title>
+<meta name="description" content="Duval Diamond Cleaning Services LLC — residential and commercial cleaning. Where Quality Shines Like a Diamond! Call 954-709-4328 or 754-234-8507.">
+<meta property="og:title" content="Duval Diamond Cleaning Services LLC">
+<meta property="og:description" content="Where Quality Shines Like a Diamond! Residential &amp; commercial cleaning.">
+<meta property="og:image" content="img/logo-full.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" type="image/png" href="img/logo.png">
+<style>
+  :root{
+    --black:#0b0b0b;
+    --black-2:#141414;
+    --black-3:#1c1c1c;
+    --gold:#d4af37;
+    --gold-light:#f1d77a;
+    --gold-dark:#a98421;
+    --text:#ece7da;
+    --muted:#a9a395;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    background:var(--black);color:var(--text);line-height:1.6;
+  }
+  h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:.01em}
+  a{color:inherit;text-decoration:none}
+  .container{width:min(1100px,92%);margin-inline:auto}
+  .gold-text{
+    background:linear-gradient(120deg,var(--gold-dark),var(--gold-light) 45%,var(--gold));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(11,11,11,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(212,175,55,.25);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-size:1.15rem;line-height:1.1}
+  .brand small{display:block;font-family:Helvetica,Arial,sans-serif;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .brand svg{width:34px;height:34px;flex:none}
+  .brand-logo{height:62px;width:auto;display:block}
+  .hero-logo{width:min(300px,70%);margin:0 auto 26px;display:block;filter:drop-shadow(0 0 30px rgba(212,175,55,.25))}
+  .about{position:relative;overflow:hidden}
+  .about .swoosh{position:absolute;right:-60px;bottom:-30px;width:520px;opacity:.18;pointer-events:none}
+  .about-box{max-width:760px;margin:0 auto;text-align:center;position:relative}
+  .about-box h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:14px}
+  .about-box .tag{color:var(--gold);font-weight:700;font-size:1.15rem;margin-bottom:22px}
+  .about-box p{color:var(--muted);font-size:1.05rem;margin-bottom:18px}
+  nav ul{display:flex;gap:26px;list-style:none;font-size:.92rem}
+  nav a:hover{color:var(--gold)}
+  .btn{
+    display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1px solid var(--gold);cursor:pointer;transition:.2s;
+  }
+  .btn-gold{background:linear-gradient(120deg,var(--gold-dark),var(--gold),var(--gold-light));color:#111;border-color:transparent}
+  .btn-gold:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .btn-outline{background:transparent;color:var(--gold)}
+  .btn-outline:hover{background:rgba(212,175,55,.12)}
+  .menu-toggle{display:none;background:none;border:1px solid var(--gold);color:var(--gold);border-radius:8px;padding:6px 12px;font-size:1rem;cursor:pointer}
+
+  /* Hero */
+  .hero{
+    position:relative;padding:110px 0 100px;text-align:center;overflow:hidden;
+    background:
+      radial-gradient(ellipse at 50% 0%,rgba(212,175,55,.18),transparent 60%),
+      var(--black);
+  }
+  .hero .eyebrow{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.78rem;margin-bottom:18px}
+  .hero h1{font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.1;margin-bottom:20px}
+  .hero p.lead{max-width:640px;margin:0 auto 34px;color:var(--muted);font-size:1.12rem}
+  .hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .sparkle{position:absolute;color:var(--gold);opacity:.55;font-size:1.4rem;animation:twinkle 3.5s infinite ease-in-out}
+  .sparkle:nth-child(1){top:18%;left:12%}
+  .sparkle:nth-child(2){top:30%;right:14%;animation-delay:1s;font-size:1rem}
+  .sparkle:nth-child(3){bottom:16%;left:22%;animation-delay:2s;font-size:.9rem}
+  .sparkle:nth-child(4){bottom:24%;right:20%;animation-delay:.5s}
+  @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.8)}50%{opacity:.8;transform:scale(1.15)}}
+
+  /* Sections */
+  section{padding:84px 0}
+  .section-title{text-align:center;margin-bottom:50px}
+  .section-title .eyebrow{color:var(--gold);letter-spacing:.28em;text-transform:uppercase;font-size:.75rem;margin-bottom:10px}
+  .section-title h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+  .section-title p{color:var(--muted);max-width:560px;margin:12px auto 0}
+  .alt{background:var(--black-2)}
+
+  /* Cards */
+  .grid{display:grid;gap:22px}
+  .grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .grid-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{
+    background:var(--black-3);border:1px solid rgba(212,175,55,.2);border-radius:var(--radius);
+    padding:30px;transition:.25s;
+  }
+  .card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 10px 30px rgba(212,175,55,.08)}
+  .card h3{color:var(--gold);font-size:1.3rem;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:.97rem}
+  .card ul{list-style:none;margin-top:14px}
+  .card li{padding:6px 0 6px 24px;position:relative;font-size:.95rem;color:var(--text)}
+  .card li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:.7rem;top:11px}
+  .icon{font-size:1.8rem;margin-bottom:12px}
+
+  /* Why us */
+  .why{text-align:center}
+  .why .num{font-family:Georgia,serif;font-size:2.4rem}
+  .why h3{font-size:1.1rem;margin:6px 0}
+
+  /* Tagline band */
+  .band{
+    text-align:center;padding:70px 0;
+    background:linear-gradient(135deg,#1a1405,#0b0b0b 50%,#1a1405);
+    border-block:1px solid rgba(212,175,55,.3);
+  }
+  .band p{font-family:Georgia,serif;font-size:clamp(1.3rem,3.2vw,2rem);font-style:italic;max-width:800px;margin:0 auto}
+
+  /* Contact */
+  .contact-wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:start}
+  .contact-info .item{display:flex;gap:14px;margin-bottom:22px}
+  .contact-info .item .ic{font-size:1.4rem;color:var(--gold);width:32px;flex:none}
+  .contact-info h4{color:var(--gold);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:2px}
+  .contact-info a:hover{color:var(--gold-light)}
+  form{display:grid;gap:14px}
+  label{font-size:.85rem;color:var(--muted)}
+  input,select,textarea{
+    width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(212,175,55,.3);
+    background:var(--black);color:var(--text);font:inherit;margin-top:4px;
+  }
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.15)}
+  textarea{min-height:120px;resize:vertical}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .note{font-size:.8rem;color:var(--muted)}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(120deg,var(--gold-dark),var(--gold),var(--gold-light));box-shadow:0 6px 20px rgba(0,0,0,.5);transition:.2s}
+  .wa-float:hover{transform:scale(1.08)}
+  footer{padding:36px 0;border-top:1px solid rgba(212,175,55,.25);text-align:center;color:var(--muted);font-size:.88rem}
+  footer .brand{justify-content:center;margin-bottom:10px;color:var(--text)}
+
+  @media(max-width:820px){
+    .contact-wrap{grid-template-columns:1fr}
+    .row{grid-template-columns:1fr}
+    .menu-toggle{display:block}
+    nav ul{
+      display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+      background:var(--black);border-bottom:1px solid rgba(212,175,55,.25);
+    }
+    nav ul.open{display:flex}
+    nav li a{display:block;padding:14px 5%}
+    .nav .btn-gold.desktop{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#top" class="brand" aria-label="Duval Diamond Cleaning Services LLC"><img src="img/logo.png" alt="Duval Diamond Cleaning Services LLC logo" class="brand-logo"></a>
+    <nav>
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="tel:+19547094328" class="btn btn-gold desktop">Call 954-709-4328</a>
+    <button class="menu-toggle" id="toggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <span class="sparkle">✦</span><span class="sparkle">✦</span><span class="sparkle">✦</span><span class="sparkle">✦</span>
+    <div class="container">
+      <img src="img/logo-full.png" alt="" class="hero-logo">
+      <p class="eyebrow">Residential &amp; Commercial Cleaning</p>
+      <h1>Where Quality Shines<br><span class="gold-text">Like a Diamond!</span></h1>
+      <p class="lead">Your space. Our passion. Professional cleaning for homes and businesses, delivered with care, detail and a diamond shine every time.</p>
+      <div class="cta">
+        <a href="https://wa.me/19547094328?text=Hello!%20I%20would%20like%20a%20free%20quote." target="_blank" rel="noopener" class="btn btn-gold">Get a Free Quote on WhatsApp</a>
+        <a href="tel:+19547094328" class="btn btn-outline">Call Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <img src="img/swoosh.png" alt="" class="swoosh">
+    <div class="container about-box">
+      <h2>Welcome to <span class="gold-text">Duval Diamond</span><br>Cleaning Services LLC</h2>
+      <p class="tag">Where Quality Shines Like a Diamond!</p>
+      <p>At Duval Diamond Cleaning Services LLC, we are dedicated to providing reliable, affordable, and high-quality residential and commercial cleaning services. Our mission is to create clean, fresh, and welcoming spaces while delivering exceptional customer service and attention to detail.</p>
+      <p>We take pride in our work and treat every home and business with care, professionalism, and respect.</p>
+    </div>
+  </section>
+
+  <section id="services" class="alt">
+    <div class="container">
+      <div class="section-title">
+        <p class="eyebrow">What We Do</p>
+        <h2>Cleaning Services <span class="gold-text">Tailored to You</span></h2>
+        <p>Whether it's your home or your workplace, we bring the same level of detail and care.</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon">🏠</div>
+          <h3>Residential Cleaning</h3>
+          <p>A fresh, spotless home so you can spend your time on what matters.</p>
+          <ul>
+            <li>Regular home cleaning</li>
+            <li>Deep cleaning</li>
+            <li>Move-in / move-out cleaning</li>
+            <li>Kitchens &amp; bathrooms</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon">🏢</div>
+          <h3>Commercial Cleaning</h3>
+          <p>A clean, professional space that makes a great impression on clients and staff.</p>
+          <ul>
+            <li>Offices</li>
+            <li>Retail &amp; storefronts</li>
+            <li>Common areas &amp; restrooms</li>
+            <li>Recurring or one-time service</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note" style="text-align:center;margin-top:22px">Need something specific? Just ask — we'll build a plan that fits your space and schedule.</p>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container">
+      <div class="section-title">
+        <p class="eyebrow">Why Choose Us</p>
+        <h2>The <span class="gold-text">Diamond</span> Standard</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card why"><div class="num gold-text">01</div><h3>Attention to Detail</h3><p>Every corner matters. We don't stop until it shines.</p></div>
+        <div class="card why"><div class="num gold-text">02</div><h3>Reliable &amp; Respectful</h3><p>On time, professional, and respectful of your home or business.</p></div>
+        <div class="card why"><div class="num gold-text">03</div><h3>Home or Business</h3><p>One trusted team for both residential and commercial needs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="container">
+      <p class="gold-text">“Your Space. Our Passion. A Diamond Shine Every Time!”</p>
+    </div>
+  </div>
+
+  <section id="contact" class="alt">
+    <div class="container">
+      <div class="section-title">
+        <p class="eyebrow">Contact Us</p>
+        <h2>Request Your <span class="gold-text">Free Quote</span></h2>
+        <p>Every space is different. Tell us about yours and we'll send you a free quote.</p>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <div class="item"><span class="ic">☎</span><div><h4>Phone</h4>
+            <a href="tel:+19547094328">954-709-4328</a><br>
+            <a href="tel:+17542348507">754-234-8507</a></div></div>
+          <div class="item"><span class="ic">💬</span><div><h4>WhatsApp</h4><a href="https://wa.me/19547094328" target="_blank" rel="noopener">Message us for a quote</a></div></div>
+          <div class="item"><span class="ic">✉</span><div><h4>Email</h4>
+            <a href="mailto:infoSertune2003@gmail.com">infoSertune2003@gmail.com</a></div></div>
+          <div class="item"><span class="ic">◆</span><div><h4>Services</h4>
+            Residential &amp; Commercial Cleaning</div></div>
+        </div>
+
+        <form id="quote" onsubmit="return sendQuote(event)">
+          <div class="row">
+            <label>Name<input type="text" name="name" required autocomplete="name"></label>
+            <label>Phone<input type="tel" name="phone" required autocomplete="tel"></label>
+          </div>
+                    <label>Service Type
+            <select name="type">
+              <option>Residential Cleaning</option>
+              <option>Commercial Cleaning</option>
+              <option>Deep Cleaning</option>
+              <option>Move-in / Move-out</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" placeholder="Size of the space, preferred dates, anything else we should know..."></textarea></label>
+          <button class="btn btn-gold" type="submit">Request Quote on WhatsApp</button>
+          <p class="note">This opens WhatsApp with your request ready to send. Prefer to call or email? Use the details on the left.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <a href="#top" class="brand"><img src="img/logo.png" alt="Duval Diamond Cleaning Services LLC" class="brand-logo" style="height:70px"></a>
+    <p>Where Quality Shines Like a Diamond!</p>
+    <p style="margin-top:8px">954-709-4328 · 754-234-8507 · <a href="mailto:infoSertune2003@gmail.com" style="color:var(--gold)">infoSertune2003@gmail.com</a></p>
+    <p style="margin-top:14px">© <span id="yr"></span> Duval Diamond Cleaning Services LLC. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const t = document.getElementById('toggle'), m = document.getElementById('menu');
+  t.addEventListener('click', () => m.classList.toggle('open'));
+  m.querySelectorAll('a').forEach(a => a.addEventListener('click', () => m.classList.remove('open')));
+
+  function sendQuote(e){
+    e.preventDefault();
+    const f = e.target;
+    const body = [
+      'Name: ' + f.name.value,
+      'Phone: ' + f.phone.value,
+      'Service: ' + f.type.value,
+      '',
+      f.message.value
+    ].join('\n');
+    const msg = 'Hello! I would like a free quote from Duval Diamond Cleaning Services.\n\n' + body;
+    window.open('https://wa.me/19547094328?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    return false;
+  }
+</script>
+<a href="https://wa.me/19547094328?text=Hello!%20I%20would%20like%20a%20free%20quote." target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30" fill="#111"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.8 1.500 5.800 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10 10 0 0 1-1.500-5.400C5.500 9.900 10.200 5.300 16 5.300s10.500 4.600 10.500 10.300S21.800 25.800 16 25.800zm5.800-7.600c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-1.900-.9-3.100-1.700-4.300-3.700-.3-.5.300-.5.900-1.600.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.900 5.100 2.200.9 3 .9 4 .8.600-.1 1.900-.8 2.200-1.500.3-.7.300-1.400.2-1.500-.1-.1-.3-.2-.6-.3z"/></svg>
+</a>
+</body>
+</html>
