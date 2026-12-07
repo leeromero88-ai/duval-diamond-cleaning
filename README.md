@@ -2,6 +2,13 @@
 Live Demo: https://duval-diamond-cleaning.vercel.app/
 
 Static one-page site (HTML + CSS + a little JavaScript). No build step.
+## Features
+
+- Quote calculator
+- Real before / after photos
+- Moving testimonials
+- Click to call and WhatsApp
+- Black & gold design matching the logo
 
 **Business:** Duval Diamond Cleaning Services LLC — residential & commercial cleaning
 **Phones:** 954-709-4328 · 754-234-8507
